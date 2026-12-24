@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Crayon-Casual-Art-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Crayon-Casual-Art-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Crayon** — Solve creative physics puzzles, sketch clean lines, and color vibrant pages.
+**Crayon** — Résolvez des énigmes de physique créatives, dessinez des lignes épurées et coloriez des pages éclatantes.
 
-[**⬇ Download Crayon APK**](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases/download/v15/Crayon-v15.apk) · [Toutes les versions](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases) · [Site web](https://wireonweblabs.netlify.app/app/crayon)
+[**⬇ Télécharger Crayon APK**](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases/download/v15/Crayon-v15.apk) · [Toutes les versions](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases) · [Site web](https://wireonweblabs.netlify.app/app/crayon)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Crayon banner" />
@@ -22,11 +22,11 @@
 
 ## Fonctionnalités
 
-- **Physics Sketch Puzzles:** Draw structural lines and geometric pathways to solve mechanical logic challenges.
-- **Vibrant Palette & Canvas Layouts:** Express your design ideas with a versatile digital color selection.
-- **Tactile Design Mechanics:** Interact with smooth interface tools engineered to provide responsive, satisfying visual feedback with every structural line you create.
-- **Storage-Friendly Container:** Access a diverse variety of standalone drawing and puzzle modules safely packed inside a single compact application setup.
-- **Resource-Efficient Architecture:** Enjoy smooth visual rendering and fast loading times while maintaining a remarkably low background cellular data footprint.
+- **Puzzles de croquis de physique:** Dessinez des lignes structurelles et des chemins géométriques pour résoudre des défis de logique mécanique.
+- **Dispositions vibrantes de palettes et de toiles:** Exprimez vos idées de conception avec une sélection de couleurs numériques polyvalente.
+- **Mécanique de conception tactile:** Interagissez avec des outils d’interface fluides conçus pour fournir un retour visuel réactif et satisfaisant pour chaque ligne structurelle que vous créez.
+- **Conteneur facile à stocker:** Accédez à une grande variété de modules de dessin et de puzzle autonomes, regroupés en toute sécurité dans une seule configuration d'application compacte.
+- **Architecture économe en ressources:** Profitez d'un rendu visuel fluide et de temps de chargement rapides tout en conservant une empreinte de données cellulaires en arrière-plan remarquablement faible.
 
 ## Comment installer
 
@@ -39,4 +39,4 @@
 
 Créé par [WireonwebLabs](https://wireonweblabs.netlify.app) · Assistance: wireonweblabs@gmail.com
 
-<sub>Mots-clés: crayon, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Mots-clés: crayon, décontracté et sportif, jeux Android, jeux mobiles, télécharger l'apk</sub>

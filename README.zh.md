@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Crayon-Casual-Art-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Crayon-Casual-Art-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Crayon** — Solve creative physics puzzles, sketch clean lines, and color vibrant pages.
+**Crayon** — 解决创造性的物理难题，绘制干净的线条，并为充满活力的页面着色。
 
-[**⬇ Download Crayon APK**](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases/download/v15/Crayon-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/crayon)
+[**⬇ 下载 Crayon APK**](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases/download/v15/Crayon-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/crayon)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Crayon banner" />
@@ -22,11 +22,11 @@
 
 ## 功能亮点
 
-- **Physics Sketch Puzzles:** Draw structural lines and geometric pathways to solve mechanical logic challenges.
-- **Vibrant Palette & Canvas Layouts:** Express your design ideas with a versatile digital color selection.
-- **Tactile Design Mechanics:** Interact with smooth interface tools engineered to provide responsive, satisfying visual feedback with every structural line you create.
-- **Storage-Friendly Container:** Access a diverse variety of standalone drawing and puzzle modules safely packed inside a single compact application setup.
-- **Resource-Efficient Architecture:** Enjoy smooth visual rendering and fast loading times while maintaining a remarkably low background cellular data footprint.
+- **物理素描谜题:** 绘制结构线和几何路径来解决机械逻辑挑战。
+- **充满活力的调色板和画布布局:** 通过多功能数字颜色选择表达您的设计理念。
+- **触觉设计机制:** 与流畅的界面工具进行交互，这些工具旨在为您创建的每条结构线提供响应灵敏、令人满意的视觉反馈。
+- **易于存储的容器:** 访问各种独立的绘图和拼图模块，这些模块安全地封装在一个紧凑的应用程序设置中。
+- **资源高效的架构:** 享受流畅的视觉渲染和快速加载时间，同时保持极低的背景蜂窝数据占用。
 
 ## 安装方法
 
@@ -39,4 +39,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: crayon, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>关键词: 蜡笔, 休闲和运动, 安卓游戏, 手机游戏, apk下载</sub>

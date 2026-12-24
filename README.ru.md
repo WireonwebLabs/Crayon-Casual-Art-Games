@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Crayon-Casual-Art-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Crayon-Casual-Art-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Crayon** — Solve creative physics puzzles, sketch clean lines, and color vibrant pages.
+**Crayon** — Решайте творческие головоломки по физике, рисуйте четкие линии и раскрашивайте яркие страницы.
 
-[**⬇ Download Crayon APK**](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases/download/v15/Crayon-v15.apk) · [Все версии](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/crayon)
+[**⬇ Скачать Crayon APK**](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases/download/v15/Crayon-v15.apk) · [Все версии](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/crayon)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Crayon banner" />
@@ -22,11 +22,11 @@
 
 ## Возможности
 
-- **Physics Sketch Puzzles:** Draw structural lines and geometric pathways to solve mechanical logic challenges.
-- **Vibrant Palette & Canvas Layouts:** Express your design ideas with a versatile digital color selection.
-- **Tactile Design Mechanics:** Interact with smooth interface tools engineered to provide responsive, satisfying visual feedback with every structural line you create.
-- **Storage-Friendly Container:** Access a diverse variety of standalone drawing and puzzle modules safely packed inside a single compact application setup.
-- **Resource-Efficient Architecture:** Enjoy smooth visual rendering and fast loading times while maintaining a remarkably low background cellular data footprint.
+- **Головоломки по физике:** Рисуйте структурные линии и геометрические пути для решения задач механической логики.
+- **Яркая палитра и макеты холста:** Выразите свои дизайнерские идеи с помощью универсального цифрового набора цветов.
+- **Тактильный дизайн Механика:** Взаимодействуйте с помощью удобных инструментов интерфейса, обеспечивающих отзывчивую и приятную визуальную обратную связь с каждой структурной линией, которую вы создаете.
+- **Удобный для хранения контейнер:** Получите доступ к разнообразным автономным модулям для рисования и головоломок, надежно упакованным в одном компактном приложении.
+- **Ресурсоэффективная архитектура:** Наслаждайтесь плавным визуальным рендерингом и быстрой загрузкой, сохраняя при этом чрезвычайно низкий уровень фонового трафика сотовой связи.
 
 ## Как установить
 

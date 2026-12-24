@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Crayon-Casual-Art-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Crayon-Casual-Art-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Crayon** — Solve creative physics puzzles, sketch clean lines, and color vibrant pages.
+**Crayon** — 創造的な物理パズルを解き、きれいな線を描き、鮮やかなページに色を塗ろう。
 
-[**⬇ Download Crayon APK**](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases/download/v15/Crayon-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/crayon)
+[**⬇ Crayon APK をダウンロード**](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases/download/v15/Crayon-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Crayon-Casual-Art-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/crayon)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Crayon banner" />
@@ -22,11 +22,11 @@
 
 ## 主な機能
 
-- **Physics Sketch Puzzles:** Draw structural lines and geometric pathways to solve mechanical logic challenges.
-- **Vibrant Palette & Canvas Layouts:** Express your design ideas with a versatile digital color selection.
-- **Tactile Design Mechanics:** Interact with smooth interface tools engineered to provide responsive, satisfying visual feedback with every structural line you create.
-- **Storage-Friendly Container:** Access a diverse variety of standalone drawing and puzzle modules safely packed inside a single compact application setup.
-- **Resource-Efficient Architecture:** Enjoy smooth visual rendering and fast loading times while maintaining a remarkably low background cellular data footprint.
+- **物理学スケッチパズル:** 構造線や幾何学的経路を描いて、機械的論理の課題を解決しましょう。
+- **鮮やかな色合いとキャンバスレイアウト:** 多彩なデジタルカラーセレクションでデザインのアイデアを表現しましょう。
+- **触覚デザインのメカニズム:** 応答性が高く、満足のいく視覚的フィードバックを、作成するすべての構造線に対して提供するように設計された、スムーズなインターフェースツールを操作できます。
+- **収納しやすい容器:** 1つのコンパクトなアプリケーションセットアップ内に安全にパッケージ化された、さまざまなスタンドアロンの描画およびパズルモジュールにアクセスできます。
+- **リソース効率の高いアーキテクチャ:** バックグラウンドでのモバイルデータ使用量を驚くほど少なく抑えながら、スムーズなビジュアルレンダリングと高速な読み込み時間を実現します。
 
 ## インストール方法
 
